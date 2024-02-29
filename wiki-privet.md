@@ -1,1 +1,1 @@
-Welcome to the GitRepo wiki privet!
+Welcome to the GitRepo wiki all!
